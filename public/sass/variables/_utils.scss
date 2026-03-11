@@ -1,0 +1,108 @@
+input{
+    border-radius: 2rem;
+    padding: 1.6rem 2.5rem;
+    border: 0;
+    display: inline-block;
+    transition: all .2s;
+    font-size: 1.4rem;
+ 
+
+    &:focus{
+        outline: 3px solid $color-yellow;
+    }
+}
+
+.flex{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.btn-main{
+    background: $color-yellow;
+    color: $color-stone-dark;
+    font-weight: 600;
+    font-size: 1.4rem;
+    line-height: 2;
+    text-transform: uppercase;
+    padding: 1rem 2rem;
+    border-radius: 4rem;
+    transition: all .2s;
+    display: inline-block;
+
+
+    &:focus{
+        background-color: $color-yellow-light;
+        outline: 2px solid $color-yellow-light;
+        outline-offset: 3px;
+    }
+
+    &:hover{
+        background-color: $color-yellow-light;
+    }
+}
+
+
+.btn-main_sm{
+    background: $color-yellow;
+    color: $color-stone-dark;
+    font-weight: 600;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    text-transform: uppercase;
+    padding: 1rem 2rem;
+    border-radius: 4rem;
+    transition: all .2s;
+    display: inline-block;
+
+    &:focus{
+        background-color: $color-yellow-light;
+        outline: 2px solid $color-yellow-light;
+        outline-offset: 3px;
+    }
+
+    &:hover{
+        background-color: $color-yellow-light;
+    } 
+}
+
+.btn-link{
+    color: $color-blue;
+    font-size: 1.4rem;
+    line-height: 2rem;
+    transition: all .2s;
+    margin: 1rem 0;
+    background: transparent;
+
+    &:hover{
+        text-decoration: underline;
+        color: $color-blue-hover;
+    }
+}
+
+.btn-secondary{
+    background: $color-stone-lightest;
+    color: $color-stone;
+    font-weight: 600;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    text-transform: uppercase;
+    padding: 1rem 2rem;
+    border-radius: 4rem;
+    transition: all .2s;
+    display: inline-block;
+    border: 1.5px solid $color-stone;
+
+    &:focus{
+        background-color: $color-stone;
+        outline: 2px solid $color-stone;
+        outline-offset: 3px;
+        color: $color-stone-darker;
+
+    }
+
+    &:hover{
+        background-color: $color-stone;
+        color: $color-stone-darker;
+    } 
+}

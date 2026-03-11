@@ -1,0 +1,35 @@
+$breakpoints: (
+  xs: 360px,
+  smd: 400px,
+  sm: 480px,
+  mds: 608px,
+  mdm: 650px,
+  md: 768px,
+  mdl: 880px,
+  mdxl: 950px,
+  lg: 1024px,
+  lg1: 1025px,
+  xl: 1280px,
+  xxl: 1440px,
+  xxxl: 2000px
+);
+
+$font-text: "Roboto Mono", monospace;
+
+$color-blue-hover: #2563eb;
+$color-blue: #3b82f6;
+$color-yellow: #efb100;
+$color-yellow-light: #fcc800;
+$color-yellow-lightest: #fff085;
+
+$color-white: #f5f5f4;
+$color-stone-lightest: #e7e5e4;
+$color-stone-light: #d6d3d1;
+$color-stone-lighterDark: #57534e;
+$color-stone: #79716b;
+$color-stone-lightDark: #44403c;
+$color-stone-dark: #44403b;
+$color-stone-darker: #292524;
+
+$color-red: #ef4444;
+$color-green: #22c55e;

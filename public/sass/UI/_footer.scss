@@ -1,0 +1,34 @@
+.cart-overview{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: $color-stone-darker;
+    padding: 2rem 4rem;
+    color: $color-stone-lightest;
+    text-transform: uppercase;
+    font-size: 1.4rem;
+
+    @include respond (mds) {
+        padding: 2rem;
+    }
+
+
+    p{
+        display: flex;
+        gap: 1rem;
+        font-weight: 600;
+        color: $color-stone-light;
+    }
+
+    a{
+        color: $color-stone-lightest;
+        transition: all .3s;
+        font-weight: 500;
+
+        &:hover{
+            color: $color-stone-light;
+            transform: scale(1.02);
+        }
+    }
+
+}

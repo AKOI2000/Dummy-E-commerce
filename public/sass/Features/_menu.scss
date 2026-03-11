@@ -1,0 +1,53 @@
+.menus {
+  .menu {
+    display: flex;
+    gap: 2rem;
+    padding: 1rem 0;
+    border-bottom: $color-stone-light 1px solid;
+    img {
+      height: 9rem;
+      width: auto;
+    }
+
+    .sold-out{
+      filter: grayscale(1);
+    }
+
+    .menu-text {
+        display: flex;
+        flex-direction: column;
+        gap: .5rem;
+        width: 100%;
+
+        .name{
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: $color-stone-dark;
+        }
+
+        .ingredient{
+            font-size: 1.4rem;
+            font-weight: 400;
+            color: $color-stone;
+            text-transform: capitalize;
+        }
+
+        .price{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: auto;
+            font-weight: 500;
+            font-size: 1.4rem;
+            color: $color-stone;
+            text-transform: uppercase;
+
+            &-button-box{
+              display: flex;
+              gap: 1rem;
+              align-items: center;
+            }
+        }
+    }
+  }
+}

@@ -1,0 +1,192 @@
+.form {
+  margin: 4rem 0 2rem;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  // justify-content: center;
+  gap: 2rem;
+
+  @include respond(mds) {
+    width: 90%;
+  }
+
+  @include respond(sm) {
+    width: 100%;
+  }
+
+  input {
+    width: 100%;
+  }
+
+  .checkbox-box {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+
+    label {
+      color: $color-stone-dark;
+      font-weight: 500;
+      font-size: 1.6rem;
+    }
+
+    input {
+      width: auto;
+      accent-color: $color-yellow;
+      width: 2rem;
+      height: 2rem;
+      transition: all 0.2s;
+
+      &:focus {
+        outline: 2px solid $color-yellow;
+        outline-offset: 3px;
+      }
+    }
+  }
+
+  .flex-fixed {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: center;
+    position: relative;
+
+    .btn-main_sm {
+      position: absolute;
+      right: 1%;
+      top: 10%;
+    }
+
+    label {
+      min-width: 25%;
+      max-width: 50%;
+      font-size: 1.6rem;
+      color: $color-stone;
+    }
+  }
+}
+
+.order {
+  width: 80%;
+  margin: auto;
+  @include respond(mds) {
+    width: 90%;
+  }
+
+  @include respond(sm) {
+    width: 100%;
+  }
+  &-heading-box {
+    display: flex;
+    align-items: center;
+    margin: 1rem 0 2rem;
+
+    .heading-2 {
+      margin-top: 0;
+    }
+
+    .status-icon {
+      display: flex;
+      align-items: center;
+      margin-left: auto;
+      gap: 1rem;
+
+      span {
+        padding: 0.5rem 1rem;
+        border-radius: 2rem;
+        font-size: 1.4rem;
+        line-height: 2rem;
+        font-weight: 600;
+        color: $color-white;
+        text-transform: uppercase;
+      }
+
+      .priority {
+        background: $color-red;
+      }
+
+      .delivery-status {
+        background: $color-green;
+      }
+    }
+  }
+
+  &-estimate {
+    background: $color-stone-light;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    &_status {
+      font-weight: 500;
+      line-height: 2.4rem;
+      color: $color-stone-lightDark;
+    }
+    &_delivery {
+      font-size: 1.2rem;
+      line-height: 1.6rem;
+    }
+  }
+
+  &-content {
+    margin: 2rem 0;
+    border-top: 1px solid $color-stone-light;
+    // padding: 1rem 0;
+
+    &_item {
+      border-bottom: 1px solid $color-stone-light;
+      padding: 1.5rem 0;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      align-items: center;
+      color: $color-stone-lightDark;
+      font-size: 1.4rem;
+      line-height: 2rem;
+
+      &-ingredient {
+        flex-basis: 100%;
+        margin-top: 1rem;
+
+        p {
+          font-style: italic;
+          font-weight: 300;
+        }
+      }
+
+      &-name {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        font-weight: 400;
+        color: $color-stone-lightDark;
+
+        span {
+          font-weight: 700;
+        }
+      }
+
+      &-price {
+        font-weight: 700;
+        color: $color-stone-lightDark;
+      }
+    }
+  }
+
+  &-total {
+    background: $color-stone-light;
+    padding: 2rem;
+
+    &_price,
+    &_price-priority {
+      font-size: 1.4rem;
+      font-weight: 500;
+      color: $color-stone-lighterDark;
+    }
+
+    &_delivery {
+      color: $color-stone-lightDark;
+      font-weight: 700;
+    }
+  }
+}

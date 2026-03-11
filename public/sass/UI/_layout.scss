@@ -1,0 +1,21 @@
+.layout{
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    height: 100dvh;
+
+    .main{
+        width: 70%;
+        margin: auto;
+        height: 100%;
+        padding: 2rem 0;
+      
+        @include respond(mds) {
+          width: 95%;
+        }
+        
+    }
+
+    header{
+        background: $color-yellow;
+    }
+}

@@ -1,0 +1,78 @@
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+
+
+  h1 {
+    font-weight: 600;
+    font-size: 3rem;
+    text-align: center;
+    line-height: 3.6rem;
+    margin-bottom: 3rem;
+    color: $color-stone-dark;
+
+    span {
+      color: $color-yellow;
+    }
+  }
+
+  form {
+    text-align: center;
+    padding: 1rem 0;
+    p {
+      line-height: 2.4rem;
+      font-size: 1.6rem;
+      color: $color-stone;
+      margin-bottom: 1rem;
+    }
+
+    input {
+      color: $color-stone;
+      background: $color-white;
+      border: 1px solid $color-stone-light;
+      width: 35rem;
+      margin-bottom: 2rem;
+      z-index: 1;
+
+      &::placeholder {
+        font-size: 1.4rem;
+        color: $color-stone;
+      }
+    }
+
+    .btn-main {
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-100%);
+      transition: all 0.6s;
+
+      &.active {
+        z-index: -100;
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+      }
+    }
+  }
+}
+
+p{
+    font-size: 1.6rem;
+    line-height: 2.4rem;
+    color: $color-stone;
+}
+
+h1{
+    color: $color-stone-dark;
+}
+
+.heading-2{
+    color: $color-stone-dark;
+    font-size: 2rem;
+    margin-top: 2rem;
+    font-weight: 600;
+    line-height: 2.4rem;
+}

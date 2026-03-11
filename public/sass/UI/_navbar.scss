@@ -1,0 +1,58 @@
+header{
+    padding: 1rem 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-transform: uppercase;
+
+    p{
+        font-weight: 600;
+        
+
+        @include respond (mds) {
+            display: none;
+        }
+    }
+
+    @include respond (mds) {
+        padding: 1rem;
+    }
+
+    a{
+        color: $color-stone-dark;
+        font-size: 1.6rem;
+    }
+
+    form{
+        max-width: 45%;
+        display: flex;
+        justify-content: right;
+    }
+
+    input{
+        border-radius: 3rem;
+        background-color: $color-yellow-lightest;
+        padding: 1.5rem 3rem;
+        width: 95%;
+        border: 0;
+        color: $color-stone-dark;
+        transition: all .2s;
+
+        @include respond (mds) {
+            padding: 1.5rem 2rem;
+        }
+        
+
+        &:hover, &:active, &:focus{
+            width: 100%;
+        }
+       
+        
+
+
+        &:focus{
+            outline: .5rem solid rgba($color-yellow-light, 1);
+            outline-offset: .4rem;
+        }
+    }
+}
