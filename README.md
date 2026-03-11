@@ -1,16 +1,77 @@
-# React + Vite
+# Dummy E-Commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple e-commerce web application that allows users to browse products, add items to a cart, calculate the total order cost, and submit an order.  
+This project focuses on core shopping cart functionality without integrating an online payment system.
 
-Currently, two official plugins are available:
+The goal of the project is to demonstrate how a typical e-commerce workflow operates, including product listing, cart management, and order submission.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Display product menu/catalog
+- Add products to cart
+- Remove items from cart
+- Update product quantities
+- Automatically calculate cart totals
+- Calculate additional fees (e.g., delivery or service fee)
+- Send order details after checkout
+- Responsive user interface
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+Frontend  
+- React  
+- Sass  
+- HTML  
+- CSS  
+
+State Management  
+- React State / Hooks
+
+Deployment  
+- Vercel
+
+---
+
+## How It Works
+
+1. Users browse the product menu.
+2. Items can be added to the cart.
+3. The cart updates automatically with quantity and totals.
+4. The application calculates the total cost including any additional fees.
+5. When the user confirms the order, the order details are sent to the system (without payment processing).
+
+---
+
+## Example Cart Flow
+
+User actions:
+
+Browse products → Add to cart → View cart → Calculate total → Submit order
+
+
+---
+
+## Future Improvements
+
+- Integrate payment gateway
+- User authentication
+- Order history
+- Backend API for order management
+- Product database
+
+---
+
+## Purpose of the Project
+
+This project was created to demonstrate core e-commerce functionality and frontend state management using React. It focuses on cart logic, UI interactions, and order flow without implementing payment systems.
+
+---
+
+## Author
+
+Alausa Olayinka  
+Full-Stack Web Developer
