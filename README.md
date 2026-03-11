@@ -69,6 +69,10 @@ Browse products → Add to cart → View cart → Calculate total → Submit ord
 
 This project was created to demonstrate core e-commerce functionality and frontend state management using React. It focuses on cart logic, UI interactions, and order flow without implementing payment systems.
 
+
+## Live site
+https://dummy-e-commerce-ochre.vercel.app/
+
 ---
 
 ## Author
